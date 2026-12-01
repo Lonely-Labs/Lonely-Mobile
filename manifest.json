@@ -1,0 +1,39 @@
+{
+  "name": "LONELY.exe — Loja de Jogos",
+  "short_name": "LONELY.exe",
+  "description": "Sua loja de jogos independente — envie, descubra e baixe jogos",
+  "start_url": "/LO/",
+  "scope": "/LO/",
+  "display": "standalone",
+  "background_color": "#12121F",
+  "theme_color": "#7B2CBF",
+  "orientation": "portrait-primary",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "categories": ["games", "utilities"],
+  "shortcuts": [
+    {
+      "name": "Início",
+      "url": "/LO/",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Biblioteca",
+      "url": "/LO/#biblioteca",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
